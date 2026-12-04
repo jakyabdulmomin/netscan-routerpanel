@@ -1,4 +1,4 @@
-# NetScan — IP scanner + router SSID + login check
+# netscan-routerpanel — IP scanner + router SSID + login check
 
 Local mini app: scan an IP range on ports **80/8080**, find connected hosts, then
 read **Wi-Fi SSID** + try router-login (Tenda / Netis / Netcore / D-Link + HTTP
@@ -18,22 +18,22 @@ Setup scripts auto-install system + Python packages.
 
 ### git clone
 ```bash
-git clone https://github.com/jakyabdulmomin/netscan-setup.git
-cd netscan-setup
+git clone https://github.com/jakyabdulmomin/netscan-routerpanel.git
+cd netscan-routerpanel
 sh setup.sh          # auto-detect Termux/Ubuntu/Kali
 ```
 
 ### wget (no git)
 ```bash
-mkdir netscan-setup && cd netscan-setup
-wget https://github.com/jakyabdulmomin/netscan-setup/archive/refs/heads/main.zip
+mkdir netscan-routerpanel && cd netscan-routerpanel
+wget https://github.com/jakyabdulmomin/netscan-routerpanel/archive/refs/heads/main.zip
 # or raw single scripts:
-wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-setup/main/setup.sh
-wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-setup/main/app/app.py
-wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-setup/main/app/router_ssid.py
-wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-setup/main/app/scanner.py
-wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-setup/main/app/index.html
-wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-setup/main/requirements.txt
+wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-routerpanel/main/setup.sh
+wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-routerpanel/main/app/app.py
+wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-routerpanel/main/app/router_ssid.py
+wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-routerpanel/main/app/scanner.py
+wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-routerpanel/main/app/index.html
+wget https://raw.githubusercontent.com/jakyabdulmomin/netscan-routerpanel/main/requirements.txt
 sh setup.sh
 ```
 

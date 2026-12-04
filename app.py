@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""NetScan — local mini app server (127.0.0.1:8765).
+"""netscan-routerpanel (127.0.0.1:8765).
 
 Phase 1: POST /api/scan      {start_ip, stop_ip, ports, timeout}
 Phase 2: POST /api/ssid      {targets?, usernames, passwords, timeout}
@@ -42,7 +42,7 @@ def build_output_text(results) -> str:
             no_login.append((line, r))
 
     lines = [
-        "# NetScan output",
+        "# netscan-routerpanel output",
         "# format: IP-ADDRESS:PORT, SSID, LOGIN_USERNAME, LOGIN_PASSWORD",
         "# empty SSID/username/password = unknown ; login-capable listed first",
         "",
@@ -55,7 +55,7 @@ def build_output_text(results) -> str:
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = "NetScan/1.0"
+    server_version = "netscan-routerpanel/1.0"
 
     def log_message(self, *a):
         pass
@@ -165,7 +165,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
-    print(f"NetScan mini app -> http://{HOST}:{PORT}  (dir: {ROOT})")
+    print(f"netscan-routerpanel -> http://{HOST}:{PORT}  (dir: {ROOT})")
     print("Scan only networks you own / are authorized to test.")
     ThreadingHTTPServer((HOST, PORT), Handler).serve_forever()
 

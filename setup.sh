@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# NetScan universal setup: Termux / Ubuntu / Kali / any Debian-like + Termux.
+# netscan-routerpanel universal setup: Termux / Ubuntu / Kali / any Debian-like + Termux.
 # Usage: sh setup.sh
 set -eu
 
